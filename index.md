@@ -1,7 +1,7 @@
 # best-bot status
-Updated 2026-11-30 13:22 UTC. Paper trading only: no real money.
+Updated 2026-12-01 04:09 UTC. Paper trading only: no real money.
 
-BTC vs today's open: **-0.5%** (checked 2026-11-30 13:22 UTC)
+BTC vs today's open: **+1.6%** (checked 2026-12-01 04:09 UTC)
 
 | Strategy | Status | Researched | Paper days | Paper trades | Paper return | Paper max DD |
 |---|---|---|---|---|---|---|
@@ -45,7 +45,7 @@ BTC vs today's open: **-0.5%** (checked 2026-11-30 13:22 UTC)
 | trend_breakout-NEARUSDT-1d | KILL | 2026-11-28 | - | - | - | - |
 | trend_breakout-FILUSDT-1d | KILL | 2026-11-28 | - | - | - | - |
 | trend_breakout-AAVEUSDT-1d | KILL | 2026-11-28 | - | - | - | - |
-| xs_momentum-1d | KILL (shadow) | 2026-11-28 | 44.0 | 58 | +6.48% | 5.0% |
+| xs_momentum-1d | KILL (shadow) | 2026-11-28 | 45.0 | 60 | +3.70% | 5.4% |
 | bb_revert_4h-BTCUSDT-4h | KILL | 2026-11-28 | - | - | - | - |
 | bb_revert_4h-ETHUSDT-4h | KILL | 2026-11-28 | - | - | - | - |
 | bb_revert_4h-BNBUSDT-4h | KILL | 2026-11-28 | - | - | - | - |
@@ -73,11 +73,11 @@ BTC vs today's open: **-0.5%** (checked 2026-11-30 13:22 UTC)
 | bb_revert_1h-XRPUSDT-1h | KILL | 2026-11-28 | - | - | - | - |
 
 ## Latest reports
+- [review-2026-12-01](https://github.com/ZahidZaki47/best-bot/blob/main/reports/review-2026-12-01.md)
 - [review-2026-11-30](https://github.com/ZahidZaki47/best-bot/blob/main/reports/review-2026-11-30.md)
 - [review-2026-11-29](https://github.com/ZahidZaki47/best-bot/blob/main/reports/review-2026-11-29.md)
 - [review-2026-11-28](https://github.com/ZahidZaki47/best-bot/blob/main/reports/review-2026-11-28.md)
 - [research-2026-11-28](https://github.com/ZahidZaki47/best-bot/blob/main/reports/research-2026-11-28.md)
 - [review-2026-11-27](https://github.com/ZahidZaki47/best-bot/blob/main/reports/review-2026-11-27.md)
-- [review-2026-11-26](https://github.com/ZahidZaki47/best-bot/blob/main/reports/review-2026-11-26.md)
 
 Lessons: [lessons.md](https://github.com/ZahidZaki47/best-bot/blob/main/lessons.md)
