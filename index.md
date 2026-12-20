@@ -1,7 +1,7 @@
 # best-bot status
-Updated 2026-12-20 17:41 UTC. Paper trading only: no real money.
+Updated 2026-12-20 21:28 UTC. Paper trading only: no real money.
 
-BTC vs today's open: **-0.6%** (checked 2026-12-20 17:41 UTC)
+BTC vs today's open: **-0.8%** (checked 2026-12-20 21:28 UTC)
 
 | Strategy | Status | Researched | Paper days | Paper trades | Paper return | Paper max DD |
 |---|---|---|---|---|---|---|
